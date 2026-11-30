@@ -1,0 +1,11 @@
+export { Hero } from './Hero';
+export { NumbersStrip } from './NumbersStrip';
+export { ProblemSection } from './ProblemSection';
+export { StickSection } from './StickSection';
+export { HowItWorks } from './HowItWorks';
+export { AppPreview } from './AppPreview';
+export { WhySection } from './WhySection';
+export { AiCareAdvice } from './AiCareAdvice';
+export { PotToFarm } from './PotToFarm';
+export { FounderCard } from './FounderCard';
+export { FinalCTA } from './FinalCTA';
