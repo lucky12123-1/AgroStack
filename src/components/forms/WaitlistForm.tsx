@@ -21,7 +21,7 @@ const waitlistSchema = z.object({
     .min(1, 'Email is required')
     .email('Please enter a valid email address'),
   interest: z.enum(INTEREST_OPTIONS, {
-    errorMap: () => ({ message: 'Please select an option' }),
+    error: 'Please select an option',
   }),
 });
 
