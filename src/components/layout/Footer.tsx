@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { footerContent, siteConfig } from '../../data/content';
+import logo from '../../assets/logo.png';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -12,46 +13,14 @@ export function Footer() {
           <div className="md:col-span-5">
             <Link
               to="/"
-              className="inline-flex items-center gap-2.5 rounded-lg py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80 focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
+              className="inline-flex items-center rounded-lg py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80 focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
               aria-label={`${siteConfig.name} home`}
             >
-              <svg
-                width="34"
-                height="34"
-                viewBox="0 0 48 48"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-                className="shrink-0"
-              >
-                {/* Trapezoid pot outline */}
-                <path
-                  d="M20.5 24.5H12.5L16.5 41.5H31.5L35.5 24.5H27.5"
-                  stroke="#FFFFFF"
-                  strokeWidth="2.8"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-                {/* Stem emerging from inside the pot */}
-                <path
-                  d="M24 29V17.5"
-                  stroke="#FFFFFF"
-                  strokeWidth="2.6"
-                  strokeLinecap="round"
-                />
-                {/* Twin leaves */}
-                <path
-                  d="M23.5 18C17 18 12.5 14 12 7.5C18.5 8 22.5 12 23.5 18Z"
-                  fill="#FFFFFF"
-                />
-                <path
-                  d="M24.5 18C31 18 35.5 14 36 7.5C29.5 8 25.5 12 24.5 18Z"
-                  fill="#FFFFFF"
-                />
-              </svg>
-              <span className="font-heading text-xl font-bold tracking-tight text-white">
-                {siteConfig.name}
-              </span>
+              <img
+                src={logo}
+                alt=""
+                className="h-[34px] w-auto shrink-0 brightness-0 invert"
+              />
             </Link>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-white/75">
               {siteConfig.tagline}
