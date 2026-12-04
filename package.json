@@ -11,13 +11,13 @@
     "format": "prettier --write \"src/**/*.{ts,tsx,css}\" index.html"
   },
   "dependencies": {
-    "@hookform/resolvers": "^3.9.1",
+    "@hookform/resolvers": "^5.9.2",
     "framer-motion": "^11.11.17",
     "lucide-react": "^0.460.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-helmet-async": "^2.0.5",
-    "react-hook-form": "^7.53.2",
+    "react-hook-form": "^7.92.0",
     "react-router-dom": "^7.18.7",
     "zod": "^4.6.7"
   },
